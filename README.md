@@ -1,0 +1,24 @@
+# Classroom & Student Management (Python)
+
+This is a simple Python project that models a **Student** and a **Classroom**.
+
+- `Student` class:
+  - Stores a student’s name and grades.
+  - Supports adding grades.
+  - Can calculate average grades.
+  - Provides a nice string representation.
+
+- `Classroom` class:
+  - Stores multiple students.
+  - Can return the **top 3 students** based on average grade.
+  - Can return a list of **failing students** (average below 51).
+
+## 🚀 How to Run
+
+1. Clone the repository or copy the code into `classes.py`.
+2. Make sure you are using **Python 3.8+**.
+3. Run the script:
+
+```bash
+python classes.py
+# students_classroom
